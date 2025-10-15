@@ -18,6 +18,6 @@ md5sum $DIR/$CNF | cut -c1-10 | awk '{print "MC5: "$1}'
 
 mkfifo $DIR/pipe$$
 ./cake_lpr/cake_lpr $DIR/$CNF $DIR/pipe$$ &
-./cadical/build/cadical $DIR/$CNF $DIR/pipe$$ --lrat --no-binary --sat --reducetarget=10
+./cadical/build/cadical $DIR/$CNF $DIR/pipe$$ --lrat --sat --reducetarget=10
 wait
 rm $DIR/$CNF $DIR/pipe$$
