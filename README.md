@@ -22,7 +22,7 @@ More specifically, I will run the following commands:
 
   mkfifo pipe
   ./cake_lpr/cake_lpr $CNF pipe &
-  ./cadical/build/cadical $CNF pipe --lrat --no-binary
+  ./cadical/build/cadical $CNF pipe --lrat
 
-By default, CaDiCaL produces binary LRAT proofs, but this is not
-supported by the cake_lpr checker yet. 
+By default, CaDiCaL produces binary LRAT proofs, and this is accepted
+by the cake_lpr checker since March 2024. 
